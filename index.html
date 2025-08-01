@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+
+<body>
+    <section class="container flex ">
+        <div class="left ">
+            <div class="close ">
+                <img class="img invert" src="svgs/close.svg" alt="">
+            </div>
+           
+            <div class="home bg-grey rounded m1">
+                <img class="invert" src="svgs/logo.svg" alt="">
+                <ul>
+                    <li class="flex"><img class="invert img" src="svgs/home.svg" alt="Home"><a
+                            href="index.html">Home</a></li>
+                    <li class="flex"><img class="invert img" src="svgs/search.svg" alt="Search"><a href="#">Search</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="library bg-grey rounded m1 mt-1 ">
+                <div class="flex">
+                    <div class="left-lib flex">
+                        <img class="img invert" src="svgs/lib.svg" alt="Library">
+                        <h4>Your Library</h4>
+                    </div>
+                    <div class="right-lib">
+                        <img class="img invert" src="svgs/plus.svg" alt="plus">
+                    </div>
+                </div>
+                <div class="listSongs">
+                   <ul>
+                   </ul>
+                </div>
+                <div class="footer">
+                    <ul class="ul">
+                        <div class="flex">
+                            <li><a href="https://www.spotify.com/pk-en/legal/">Legal</a></li>
+                            <li><a href="https://www.spotify.com/pk-en/safetyandprivacy/">Safety & Privacy Center</a>
+                            </li>
+                        </div>
+                        <div class="flex">
+                            <li><a href="https://www.spotify.com/pk-en/legal/privacy-policy/">Privacy Policy</a></li>
+                            <li><a href="https://www.spotify.com/pk-en/legal/cookies-policy/">Cookies</a></li>
+                            <li><a href="https://www.spotify.com/pk-en/legal/privacy-policy/#s3">About Ads</a></li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="header  flex">
+                <div class="hamburger-container">
+                    <img class="img invert hamburger" src="svgs/burger.svg" alt="">
+                </div>
+                <div class="icons">
+                    <img class="invert img" src="svgs/left.svg" alt="Left">
+                <img class="invert img" src="svgs/right.svg" alt="right">
+            </div>
+        <div class="buttons">
+            <button class="signup-btn">Sign Up</button>
+        <button class="login-btn">Log in</button>
+    </div>
+</div>
+<div class="popular">
+    <div class="flex1 mt-2">
+        <h1><a href="#">Popular Artists</a></h1>
+        <a class="showall" href="#">Show All</a>
+    </div>
+    <div id="artist" class="artist">
+        <div class="artist1 " data-folder="pritam">
+            <button class="play"><img src="svgs/play.svg" alt="play"></button>
+           <img class="image" src="images/Pritam.jpeg" alt=""> 
+            <h3>Pritam</h3>
+            <small>Artist</small>
+        </div>
+        <div class="artist1 " data-folder="arjit">
+            <button class="play"><img src="svgs/play.svg" alt="play"></button>
+            <img class="image" src="images/arjit.jpeg" alt="">
+            <h3>Arjit Singh</h3>
+            <small>Artist</small>
+        </div>
+        <div class="artist1" data-folder="shubh">
+            <button class="play"><img src="svgs/play.svg" alt="play"></button>
+            <img class="image" src="images/shubh.jpeg" alt="">
+            <h3>Shubh</h3>
+            <small>Artist</small>
+        </div>
+        <div class="artist1" data-folder="atif">
+            <button class="play"><img src="svgs/play.svg" alt="play"></button>
+            <img class="image" src="images/atif.jpeg" alt="">
+            <h3>Atif Aslam</h3>
+            <small>Artist</small>
+        </div>
+        <div class="artist1" data-folder="diljit">
+            <button class="play"><img src="svgs/play.svg" alt="play"></button>
+            <img class="image" src="images/diljit.jpeg" alt="">
+            <h3>Diljit Dosanjh</h3>
+            <small>Artist</small>
+        </div>
+    </div>
+   
+</div>
+<div class="play-bar">
+        
+    <div class="banner">
+        <div class="songName">
+            
+        </div>
+        <div class="play-options">
+            <img id="previous" src="svgs/prev.svg" alt="">
+            <img id="play" src="svgs/playnow.svg" alt="">
+            <img id="next" src="svgs/next.svg" alt="">
+        </div>
+    <div class="songTime">
+        
+    </div>
+    </div>
+    <div class="playbar">
+    <div class="circle"></div>
+    </div>
+    <div class="volume">
+        <img id="mute" class="img invert mute-unmute" src="svgs/volumeup.svg" alt="">
+        <div class="range">
+            <input id="input" class="range" type="range">
+        </div>
+    </div>
+</div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

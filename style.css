@@ -1,0 +1,382 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --a:0;
+}
+body {
+    background-color: black;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.left {
+    width: 25vw;
+    margin-top: 0px;
+    
+}
+
+.home {
+    min-height: 25vh;
+    padding: 10px;
+}
+
+.home ul li {
+    list-style: none;
+    gap: 20px;
+    padding-top: 10px;
+    margin-top: 15px;
+
+}
+
+.home ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.home ul li small {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.left-lib {
+    width: 90vw;
+    margin-top: 0;
+    position: relative;
+}
+
+.left-lib img {
+    position: absolute;
+    top: 0;
+    padding-right: 2px;
+
+}
+
+.left-lib h4 {
+    padding-left: 40px;
+    padding-top: 5px;
+    color: grey;
+
+}
+
+.right-lib {
+    width: 10vw;
+    align-items: center;
+}
+
+.right-lib img {
+    width: 20px;
+    padding-top: 2px;
+}
+
+.library {
+    height: 40vh;
+    padding: 20px;
+
+}
+
+.footer {
+    font-size: 10px;
+    margin: 5px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: 10px;
+}
+
+.footer div {
+    margin: 5px 0;
+    position: relative;
+    bottom: 0;
+}
+
+
+.footer ul li {
+    list-style: none;
+    padding-left: 5px;
+}
+
+.footer ul li a {
+    color: grey;
+    text-decoration: none;
+    padding-left: 20px;
+}
+
+
+.playlist {
+    margin-top: 30px;
+}
+
+.playlist h4 {
+    background-color: rgba(128, 128, 128, 0.196);
+    height: 30px;
+    text-align: center;
+    width: 100%;
+    border-radius: 10px;
+    padding-top: 10px;
+    font-weight: 80px;
+
+}
+
+.right {
+    width: 75vw;
+    margin: 10px 0px;
+}
+
+.login-btn {
+    
+    width: 100px;
+    height: 50px;
+    background: white;
+    border: 1px solid grey;
+    border-radius: 50px;
+    color: black;
+    font-weight: bold;
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    
+
+
+}
+.signup-btn{
+    background: none;
+    color:grey;
+    margin-right: 20px;
+    border:none;
+    font-weight: bold;
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(13, 13, 13);
+    height: 5vw;
+    
+}
+
+.header>* {
+    padding: 20px;
+}
+.icons{
+    padding: 20px;
+}
+.icons >*{
+    padding-left: 10px;
+}
+.popular{
+    background-color: rgb(37, 36, 36);
+    height: 35vw;
+    margin-top: 10px;
+    margin-left: 0px;
+    overflow-y: scroll;
+    scrollbar-color: rgb(52, 50, 50) rgb(72, 70, 70);
+    
+}
+.flex1{
+    padding-top:30px ;
+}
+.flex1 h1 a{
+    text-decoration: none;
+    color: white;
+}
+.flex1 .showall{
+    color: grey;
+    text-decoration: none;
+    padding-top: 5px;
+}
+.artist{
+    margin: 20px ;
+    gap: 10px;
+    display: flex;
+    
+}
+
+.artist1{
+    position: relative;
+    padding-bottom:30px ;
+}
+.artist1:hover{
+    background-color: rgb(54, 53, 53);
+    opacity: var(--a);
+    --a:1
+}
+.play{
+    background-color: #1fdf64;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    position: absolute;
+    top: 125px;
+    right: 20px;
+    transition: all 10ms ease-in;
+    border: none;
+    opacity: var(--a);
+
+}
+
+.listSongs{
+    margin-top: 10px;
+}
+.listSongs ul{
+    
+    padding: 15px 20px;
+    height: 15vw;
+    overflow-y: scroll;
+    scrollbar-color: rgb(32, 32, 32) rgb(75, 75, 75);
+}
+.listSongs ul li{
+    list-style-type:decimal;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+    padding: 12px 0px;
+    
+}
+.play-bar{
+    position: fixed;
+    bottom: 15px;
+    width:73.5vw;
+    height: 5vw;
+    
+}
+.banner{
+    background-color:rgb(109, 109, 109) ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius:10px ;
+    min-height: 3vw;
+    gap: 10px;
+}
+.playbar{
+    border: 2px solid rgb(253, 253, 253);
+    width: 99%;
+    background-color: white;
+    height: 1px;
+    border-radius: 100px;
+    margin-top: 5px;
+    cursor: pointer;
+
+}
+.circle{
+    
+    width: 10px;
+    height: 10px;
+    border-radius:100px ;
+    background-color: aliceblue;
+    position: relative;
+    bottom: 5px;
+    left: 0%;
+    padding-left: 0;
+   
+}
+.songName{
+    margin-left: 10px;
+}
+.songTime{
+    margin-right: 10px;
+}
+ .hamburger{ 
+    visibility: hidden;
+    margin-right: 10px;
+}
+.icons{
+    position: absolute;
+    left: 25vw;
+}
+.close{
+    visibility: hidden;
+}
+.volume{
+    cursor: pointer;
+    width: 10px;
+    display: flex;
+}
+.volume input[type="range"] {
+    accent-color: rgb(193, 203, 201);
+    width: 60px;
+    height: 3px;  
+  }
+
+@media (max-width:768px) {
+    .left{
+        position: relative;
+        left: -100%;
+        z-index: 1;
+        width: 20rem;
+    }
+    .right{
+       position:fixed;
+       width: 100%;
+    }
+    .icons{
+        display: none;
+    }
+    .signup-btn{
+        position: absolute;
+        left: 50vw;
+        margin-top: 5px;
+    }
+    .login-btn{
+    width: 60px;
+    height: 30px;
+    }
+    .popular{
+        height: 150vw;
+    }
+    .artist{
+        flex-direction: column;
+    }
+    .flex1{
+        margin-top: 10px;
+        padding: 0px;
+    }
+    .library{
+        height: 47vh;
+    }
+    .listSongs ul{
+        height: 33vh;
+    }
+    .play-bar {
+        position: fixed;
+        bottom: 90px; 
+        width: 99.5vw;
+        height: 0vw; 
+    }
+    .banner{
+        height:60px ;
+    }
+    .songName{
+        font-size: x-small;
+        
+    }
+    .songTime{
+        font-size: xx-small;
+    }
+    .play-options{
+        width: 150px;
+    }
+    .hamburger{
+        visibility: visible;
+    }
+    .close {
+            visibility: visible;
+            position: absolute;
+            left: 17rem;
+            top: 1rem;
+        }
+}
+
